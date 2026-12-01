@@ -399,25 +399,42 @@
 <body>
     <div class="stars" aria-hidden="true"></div>
 
-    <!-- NAVBAR -->
-    <nav class="nav">
-        <div class="container">
-            <a class="brand" href="#home" aria-label="Home">
-                <span class="dot"></span>
-                <span>Pravin&nbsp;Raj&nbsp;G</span>
-            </a>
-            <div class="links" role="navigation" aria-label="Primary">
-                <a href="#home">Home</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#certifications">Certifications</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">Menu ▾</button>
+    
+<!-- NAVBAR -->
+<nav class="nav">
+    <div class="container">
+        <a class="brand" href="#home" aria-label="Home">
+            <span class="dot"></span>
+            <span>Pravin&nbsp;Raj&nbsp;G</span>
+        </a>
+
+        <div class="links" role="navigation" aria-label="Primary">
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#activities">Achievements</a>
+            <a href="#contact">Contact</a>
         </div>
- 
-    </nav>
+
+        <button class="menu-btn" id="menuBtn"
+                aria-expanded="false"
+                aria-controls="mobileMenu">
+            Menu ▾
+        </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#activities">Achievements</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
     <!-- HERO: Welcome + About side-by-side -->
     <section id="home">
@@ -448,63 +465,142 @@
 
     <!-- SKILLS -->
     <!-- SKILLS -->
-<!-- SKILLS -->
+
+
+<!-- TECHNICAL SKILLS -->
 <section id="skills">
-  <div class="container">
-    <h2 class="section-title">Skills</h2>
-    <p class="section-sub">Technical skills with proficiency levels.</p>
+    <div class="container">
 
-    <div class="skill">
-      <div class="skill-info">
-        <span>Java</span>
-        <span class="percent">75%</span>
-      </div>
-      <div class="progress-bar">
-        <div class="progress" data-progress="75"></div>
-      </div>
-    </div>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-sub">
+            Technologies and tools I use to build applications.
+        </p>
 
-    <div class="skill">
-      <div class="skill-info">
-        <span>Python</span>
-        <span class="percent">40%</span>
-      </div>
-      <div class="progress-bar">
-        <div class="progress" data-progress="40"></div>
-      </div>
-    </div>
+        <div class="grid skill-grid">
 
-    <div class="skill">
-      <div class="skill-info">
-        <span>HTML / CSS</span>
-        <span class="percent">80%</span>
-      </div>
-      <div class="progress-bar">
-        <div class="progress" data-progress="80"></div>
-      </div>
-    </div>
+            <div class="card skill-card">
+                <div class="skill-heading">
+                    <span class="skill-icon">🧠</span>
+                    <h3>Core Subject Proficiencies</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="chip">OOP</span>
+                    <span class="chip">DBMS</span>
+                </div>
+            </div>
 
-    <div class="skill">
-      <div class="skill-info">
-        <span>JavaScript</span>
-        <span class="percent">30%</span>
-      </div>
-      <div class="progress-bar">
-        <div class="progress" data-progress="30"></div>
-      </div>
-    </div>
+            <div class="card skill-card">
+                <div class="skill-heading">
+                    <span class="skill-icon">🌐</span>
+                    <h3>Web Technologies</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="chip">HTML</span>
+                    <span class="chip">CSS</span>
+                    <span class="chip">JavaScript</span>
+                </div>
+            </div>
 
-    <div class="skill">
-      <div class="skill-info">
-        <span>MySQL</span>
-        <span class="percent">70%</span>
-      </div>
-      <div class="progress-bar">
-        <div class="progress" data-progress="70"></div>
-      </div>
+            <div class="card skill-card">
+                <div class="skill-heading">
+                    <span class="skill-icon">💻</span>
+                    <h3>Programming Languages</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="chip">Java</span>
+                    <span class="chip">Python</span>
+                </div>
+            </div>
+
+            <div class="card skill-card">
+                <div class="skill-heading">
+                    <span class="skill-icon">🗄️</span>
+                    <h3>Databases</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="chip">MySQL</span>
+                    <span class="chip">SQL</span>
+                    <span class="chip">MongoDB</span>
+                </div>
+            </div>
+
+            <div class="card skill-card">
+                <div class="skill-heading">
+                    <span class="skill-icon">🛠️</span>
+                    <h3>Tools & Platforms</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="chip">GitHub</span>
+                    <span class="chip">VS Code</span>
+                    <span class="chip">IntelliJ IDEA</span>
+                </div>
+            </div>
+
+        </div>
     </div>
-  </div>
 </section>
+
+<style>
+.skill-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    position: relative;
+    overflow: hidden;
+    transition: transform .3s ease, border-color .3s ease,
+                box-shadow .3s ease;
+    background: linear-gradient(145deg, #122747, #0d1a33);
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: 0 0 22px rgba(103, 232, 249, .18);
+}
+
+.skill-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.skill-heading h3 {
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.skill-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(103, 232, 249, .12);
+    font-size: 22px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags .chip {
+    margin: 0;
+    color: var(--accent);
+    border-color: rgba(103, 232, 249, .25);
+    background: rgba(103, 232, 249, .07);
+    font-size: .88rem;
+}
+
+.skill-tags .chip:hover {
+    background: rgba(103, 232, 249, .18);
+}
+</style>
+
 
 <!-- CSS -->
 <style>
@@ -533,6 +629,32 @@
     border-radius: 20px;
     transition: width 2s ease; /* animation */
   }
+
+
+/* Mobile Navigation */
+.mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 24px;
+    background: #101a2b;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.mobile-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.mobile-menu a:hover {
+    color: #00d4ff;
+}
+
+.mobile-menu[hidden] {
+    display: none;
+}
+
 </style>
 
 <!-- JavaScript -->
@@ -547,89 +669,308 @@
 
     <!-- PROJECTS -->
     <!-- PROJECTS -->
+
+<!-- PROJECTS -->
 <section id="projects">
     <div class="container">
-        <h2 class="section-title">Projects</h2>
-        <p class="section-sub">A few things I've built recently.</p>
+
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-sub">
+            Projects where I applied my technical knowledge to solve real-world problems.
+        </p>
+
         <div class="grid projects">
-            <article class="card project">
-                <h3>URL Shortener — Python Tkinter</h3>
-                <p>Desktop GUI app using <strong>Tkinter</strong> and <strong>pyshorteners</strong> to shorten URLs with input validation, copy-to-clipboard, and error handling. Designed a clean, user-friendly interface for seamless usage.</p>
-                <p style="margin-top:8px">
-                    <a href="https://github.com/PRAVIN-RAJ-G/Projects" 
-                       class="btn" target="_blank" rel="noopener">View Code ↗</a>
+
+            <!-- Project 1 -->
+            <article class="card project project-card">
+                <div class="project-icon">🔗</div>
+                <h3>URL Shortener</h3>
+                <p>
+                    Developed a desktop application using Python Tkinter
+                    and pyshorteners to shorten long URLs. Includes URL
+                    validation, copy-to-clipboard functionality and
+                    error handling.
                 </p>
+
+                <div class="project-tags">
+                    <span class="chip">Python</span>
+                    <span class="chip">Tkinter</span>
+                    <span class="chip">pyshorteners</span>
+                </div>
+
+                <a href="https://github.com/PRAVIN-RAJ-G/Projects"
+                   class="btn primary"
+                   target="_blank" rel="noopener">
+                    View Code ↗
+                </a>
             </article>
-            <article class="card project">
-                <h3>Billing Management System — Java AWT + MySQL</h3>
-                <p>Built a billing system with product management, customer records, billing & invoice generation. Structured MySQL tables ensure accurate transactions and smooth operations.</p>
-                <p style="margin-top:8px">
-                    <a href="https://github.com/PRAVIN-RAJ-G/SUPER_BILLING" 
-                       class="btn" target="_blank" rel="noopener">View Code ↗</a>
+
+            <!-- Project 2 -->
+            <article class="card project project-card">
+                <div class="project-icon">🧾</div>
+                <h3>Supermarket Billing System</h3>
+                <p>
+                    Developed a Java AWT-based billing application
+                    integrated with MySQL using JDBC. Supports product
+                    management, bill calculation and inventory updates.
                 </p>
+
+                <div class="project-tags">
+                    <span class="chip">Java</span>
+                    <span class="chip">AWT</span>
+                    <span class="chip">MySQL</span>
+                    <span class="chip">JDBC</span>
+                </div>
+
+                <a href="https://github.com/PRAVIN-RAJ-G/SUPER_BILLING"
+                   class="btn primary"
+                   target="_blank" rel="noopener">
+                    View Code ↗
+                </a>
             </article>
-            <article class="card project">
+
+            <!-- Project 3 -->
+            <article class="card project project-card">
+                <div class="project-icon">💊</div>
                 <h3>Medication Reminder System</h3>
-                <p>Python + MongoDB app for patient logins, doctor selection, medication tracking, and timely dosage alerts. Flexible data storage and scheduling for reminders.</p>
-                <p style="margin-top:8px">
-                    <a href="https://github.com/PRAVIN-RAJ-G/MEDICATION-REMAINDER-SYSTEM" 
-                       class="btn" target="_blank" rel="noopener">View Code ↗</a>
+                <p>
+                    Developed a medication scheduling application with
+                    user registration, login and OTP verification.
+                    Uses scheduled medicine timings and email notifications
+                    to remind users to take their medicines.
                 </p>
+
+                <div class="project-tags">
+                    <span class="chip">HTML</span>
+                    <span class="chip">CSS</span>
+                    <span class="chip">Bootstrap</span>
+                    <span class="chip">Python</span>
+                    <span class="chip">MongoDB</span>
+                </div>
+
+                <a href="https://github.com/PRAVIN-RAJ-G/MEDICATION-REMAINDER-SYSTEM"
+                   class="btn primary"
+                   target="_blank" rel="noopener">
+                    View Code ↗
+                </a>
             </article>
+
         </div>
     </div>
 </section>
 
+<style>
+.project-card {
+    display: flex;
+    flex-direction: column;
+    transition: transform .3s ease,
+                border-color .3s ease,
+                box-shadow .3s ease;
+}
 
-    <!-- EDUCATION -->
-    <section id="education">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="card timeline">
-                <div class="edu">
-                    <strong>B.E.— Computer Science and Engineering</strong>
-                    <div class="meta">M. Kumaraswamy College of Engineering, Karur · CGPA: 7.60*/10 · — Present</div>
-                </div>
-                <div class="edu">
-                    <strong>Grade 12 (Matric)</strong>
-                    <div class="meta">Achyuta Academy, Tamil Nadu · 80.1% · 2022 — 2023</div>
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+    box-shadow: 0 0 24px rgba(103,232,249,.18);
+}
+
+.project-icon {
+    font-size: 32px;
+    margin-bottom: 14px;
+}
+
+.project-card h3 {
+    color: var(--text);
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 10px 0 20px;
+}
+
+.project-tags .chip {
+    margin: 0;
+    color: var(--accent);
+    font-size: .82rem;
+}
+
+.project-card .btn {
+    align-self: flex-start;
+    margin-top: auto;
+}
+</style>
+
+  
+<!-- EDUCATION -->
+<section id="education">
+    <div class="container">
+
+        <h2 class="section-title">Education</h2>
+        <p class="section-sub">
+            My academic journey and educational qualifications.
+        </p>
+
+        <div class="education-grid">
+
+            <div class="card education-card">
+                <div class="education-icon">🎓</div>
+
+                <div class="education-details">
+                    <span class="education-year">2023 – 2027</span>
+
+                    <h3>B.E. Computer Science and Engineering</h3>
+
+                    <p>
+                        M. Kumarasamy College of Engineering,
+                        Karur, Tamil Nadu
+                    </p>
+
+                    <div class="score-badge">
+                        CGPA: 7.60 / 10
+                    </div>
                 </div>
             </div>
+
+            <div class="card education-card">
+                <div class="education-icon">🏫</div>
+
+                <div class="education-details">
+                    <span class="education-year">2022 – 2023</span>
+
+                    <h3>Higher Secondary Education (Grade 12)</h3>
+
+                    <p>
+                        Achyuta Academy Matric.Hr.Sec.School, Dindigul, Tamil Nadu
+                    </p>
+
+                    <div class="score-badge">
+                        Percentage: 80.1%
+                    </div>
+                </div>
+            </div>
+
         </div>
-    </section>
-
-    <!-- CERTIFICATIONS -->
-    <section id="certifications">
-    <div class="container">
-        <h2 class="section-title">Certifications</h2>
-<div class="grid" style="gap:12px">
-
-    <div class="card">
-    <strong>🏆 Power BI Workshop</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Successfully participated in the Power BI Workshop and gained practical knowledge in data visualization and business intelligence tools during Aug 2024.
-    </div>
-</div>
-    
-<div class="card">
-    <strong>🤖 Responsible & Safe AI Systems – NPTEL</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Earned Elite Certification from NPTEL by successfully completing the course during Jul–Oct 2025 with a score of 64%.
-    </div>
-</div>
-
-<div class="card">
-    <strong>🖥️ Human Computer Interaction (In English) – NPTEL</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Earned Elite Certification from NPTEL by successfully completing the course during Jan–Apr 2026 with a score of 95%.
-    </div>
-</div>
-
-</div>
-        
-        
     </div>
 </section>
+
+<style>
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    transition: .3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: 0 0 22px rgba(103,232,249,.16);
+}
+
+.education-icon {
+    min-width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    background: rgba(103,232,249,.12);
+    border-radius: 14px;
+}
+
+.education-year {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: .9rem;
+}
+
+.education-details h3 {
+    margin: 9px 0;
+    font-size: 1.08rem;
+}
+
+.education-details p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.education-card .score-badge {
+    font-size: .85rem;
+}
+</style>
+
+
+  
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+    <div class="container">
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="grid" style="gap:16px">
+
+            <div class="card">
+                <strong>🏆 Power BI Workshop</strong>
+                <div class="section-sub" style="margin-top:10px">
+                    Participated in a Power BI workshop and gained practical knowledge
+                    of data visualization and business intelligence tools.
+                </div>
+                <div class="section-sub" style="margin-top:10px">
+                    <b>Completed:</b> August 2024
+                </div>
+            </div>
+
+            <div class="card">
+                <strong>☕ Java (Basics) – HackerRank</strong>
+                <div class="section-sub" style="margin-top:10px">
+                    Successfully completed the Java Basics certification,
+                    demonstrating fundamental knowledge of Java programming.
+                </div>
+                <div class="section-sub" style="margin-top:10px">
+                    <b>Completed:</b> March 2025
+                </div>
+            </div>
+
+            <div class="card">
+                <strong>🤖 Responsible &amp; Safe AI Systems – NPTEL</strong>
+                <div class="section-sub" style="margin-top:10px">
+                    Earned Elite Certification by completing the NPTEL course.
+                </div>
+                <div class="section-sub" style="margin-top:10px">
+                    <b>Duration:</b> July–October 2025
+                    <br>
+                    <b>Score:</b> 64%
+                </div>
+            </div>
+
+            <div class="card">
+                <strong>🖥️ Human Computer Interaction – NPTEL</strong>
+                <div class="section-sub" style="margin-top:10px">
+                    Earned Elite Certification by completing the NPTEL course.
+                </div>
+                <div class="section-sub" style="margin-top:10px">
+                    <b>Duration:</b> January–April 2026
+                    <br>
+                    <b>Score:</b> 95%
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 
     <!-- ACTIVITIES -->
     <section id="activities">
@@ -639,31 +980,34 @@
 ```
     <div class="grid" style="gap:12px">
 
-    <div class="card">
-    <strong>🎯 Technical Workshops</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Participated in technical workshops to enhance practical knowledge and strengthen technical skills across various domains.
+   
+<div class="card">
+    <strong>🏆 Paper Presentation – Impact on Social Media</strong>
+    <div class="section-sub" style="margin-top:10px">
+        Secured second place in a paper presentation on
+        "Impact on Social Media" conducted at M. Kumarasamy
+        College of Engineering (MKCE).
     </div>
 </div>
 
 <div class="card">
-    <strong>📄 Paper Presentations</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Presented technical papers at academic events, improving communication, presentation, and research skills.
+    <strong>🥉 CHAKRAVYUH – Idea Pitching</strong>
+    <div class="section-sub" style="margin-top:10px">
+        Secured third prize in the CHAKRAVYUH Idea Pitching event
+        for presenting a Hostel Management System project
+        developed using HTML and CSS.
     </div>
 </div>
 
 <div class="card">
-    <strong>💡 Hackathon Participation</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Participated in the Hackathon conducted during Rathinam Grand Fest (RGF) at Rathinam Group of Institutions, Coimbatore, focusing on innovative problem-solving and teamwork.
+    <strong>💻 Rathinam Grand Fest (RGF) – Hackathon Participation</strong>
+    <div class="section-sub" style="margin-top:10px">
+        Participated in a 24-hour hackathon conducted by
+        Rathinam Group of Institutions, Coimbatore, gaining
+        experience in teamwork and innovative problem-solving.
     </div>
-</div>
-
-<div class="card">
-    <strong>🏅 Sports & Fitness</strong>
-    <div class="section-sub" style="margin:10px 0 0">
-        Actively involved in fitness activities and participated in Kabaddi, promoting teamwork, discipline, and physical well-being.
+    <div class="section-sub" style="margin-top:10px">
+        <b>Event Date:</b> March 4–5, 2026
     </div>
 </div>
 
@@ -701,14 +1045,20 @@
                         <div><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/pravin-raj-g-b445201a9/">linkedin.com/in/pravin-raj-g-b445201a9</a></div>
                     </div>
                 </div>
-                <div class="card contact-card">
-                    <div class="icon">🧑‍💻</div>
-                    <div>
-                        <strong>GitHub</strong>
-                        <div><a target="_blank" rel="noopener" href="https://github.com/PRAVIN-RAJ-G/PRAVIN-RAJ-G">github.com/PRAVIN-RAJ-G</a></div>
-                    </div>
-                </div>
-            </div>
+               
+<div class="card contact-card">
+    <div class="icon">🧑‍💻</div>
+    <div>
+        <strong>GitHub</strong>
+        <div>
+            <a target="_blank" rel="noopener"
+               href="https://github.com/PRAVIN-RAJ-G">
+               github.com/PRAVIN-RAJ-G
+            </a>
+        </div>
+    </div>
+</div>
+
             <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap">
                 <a class="btn" href="#home">Back to top ↑</a>
             </div>
@@ -722,22 +1072,22 @@
     </footer>
 
     <script>
-        // Mobile menu toggle
-        const btn = document.getElementById('menuBtn');
-        const menu = document.getElementById('mobileMenu');
-        btn ? .addEventListener('click', () => {
-            const expanded = btn.getAttribute('aria-expanded') === 'true';
-            btn.setAttribute('aria-expanded', String(!expanded));
-            menu.hidden = expanded;
-        });
+// Mobile menu toggle
+const btn = document.getElementById('menuBtn');
+const menu = document.getElementById('mobileMenu');
 
-        function closeMenu() {
-            btn.setAttribute('aria-expanded', 'false');
-            menu.hidden = true
-        }
+if (btn && menu) {
+    btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
 
-        // Dynamic year
-        document.getElementById('year').textContent = new Date().getFullYear();
+        btn.setAttribute('aria-expanded', String(!expanded));
+        menu.hidden = expanded;
+    });
+}
+
+// Dynamic year
+document.getElementById('year').textContent = new Date().getFullYear();
+
     </script>
 </body>
 
